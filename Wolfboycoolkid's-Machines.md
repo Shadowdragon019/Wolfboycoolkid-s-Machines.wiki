@@ -1,3 +1,5 @@
-Welcome to the Wolfboycoolkid's Machines wiki! This is *very* work in progress!
- 
+Wolfboycoolkid's Machines is about adding many machines for automation & is incredibly unique from textures, mechanics, too everything about it.
+
+
+
 The first new ore you'll encounter is **[Gatunium](https://github.com/Shadowdragon019/Wolfboycoolkid-s-Machines/wiki/Gatunium)**
