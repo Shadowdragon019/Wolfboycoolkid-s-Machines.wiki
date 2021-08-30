@@ -1,4 +1,4 @@
-Wolfboycoolkid's Machines is about adding many machines for automation & is incredibly unique from textures, mechanics, too everything about it.
+Wolfboycoolkid's Machines is about adding many machines for automation, is incredibly unique from textures to mechanics and is not afraid of trying anything new (and possibly stupid!)
 
 More details
 
